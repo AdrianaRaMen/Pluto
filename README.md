@@ -64,6 +64,12 @@ Si el usuario escribe letras o un número negativo en la cantidad, el programa l
 
 Los archivos ya traen algunos datos de ejemplo para probar el programa.
 
-## Librerías utilizadas
-- pandas, para guardar y cargar los datos en archivos CSV: https://pandas.pydata.org/docs/
+## Librerías y funciones utilizadas
+- pandas, para guardar y cargar los datos en archivos CSV:
+  - pandas.DataFrame: https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html
+  - DataFrame.to_csv: https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_csv.html
+  - pandas.read_csv: https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html
+  - Series.to_list: https://pandas.pydata.org/docs/reference/api/pandas.Series.to_list.html
 - pathlib, para revisar si un archivo existe: https://docs.python.org/3/library/pathlib.html
+- open con encoding="utf-8", para leer y escribir los archivos de texto: https://docs.python.org/3/builtins/functions.html#open
+- Métodos de cadenas (isdigit, strip, replace, count), para validar lo que escribe el usuario: https://docs.python.org/3/builtins/stdtypes.html
