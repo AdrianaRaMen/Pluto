@@ -266,7 +266,7 @@ def guardar_datos():
     df_gastos = pd.DataFrame(diccionario_gastos)
 
     diccionario_ingresos = {
-            "Ingresos": lista_ingresos,
+        "Ingresos": lista_ingresos,
     }
     df_ingresos = pd.DataFrame(diccionario_ingresos)
 
