@@ -1,3 +1,5 @@
-ingreso,4800.0,apoyo econÛmico
-ingreso,200.0,mam·
+ingreso,4800.0,apoyo econ√≥mico
+ingreso,200.0,mam√°
 gasto,50.0,transporte
+gasto,10.0,comida
+gasto,500.0,comida
