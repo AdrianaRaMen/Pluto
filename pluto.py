@@ -267,7 +267,7 @@ def guardar_datos():
 
     diccionario_ingresos = {
             "Ingresos": lista_ingresos,
-        }
+    }
     df_ingresos = pd.DataFrame(diccionario_ingresos)
 
     df_gastos.to_csv("historialGastos.csv", index=False)
